@@ -1,8 +1,15 @@
 # Simple ReAct Agent with Tool Use
 
-[![Author](https://img.shields.io/badge/Author-Adeyemi%20Adedoyin%20Simeon-blue)](https://github.com/SimeonDee)
-[![Python Version](https://img.shields.io/badge/python-3.13+-blue.svg)](https://www.python.org/downloads/)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+
+[![Author](https://img.shields.io/badge/Author-Adedoyin%20Simeon%20Adeyemi-blue?logo=github&logoColor=white)](https://github.com/SimeonDee)
+[![Python 3.11+](https://img.shields.io/badge/python-3.11+-blue.svg)](https://www.python.org/downloads/)
+[![LangChain](https://img.shields.io/badge/LangChain-v1.2.10+-green.svg)](https://pypi.org/project/langchain/)
+[![Langgraph](https://img.shields.io/badge/Langgraph-v1.0.10+-brightgreen.svg)](https://pypi.org/project/langgraph/)
+[![OpenAI API](https://img.shields.io/badge/OpenAI-GPT--4o-orange.svg)](https://openai.com)
+[![Wikipedia](https://img.shields.io/badge/Wikipedia-v1.4.0+-brightgreen.svg)](https://pypi.org/project/wikipedia/)
+[![DuckDuckGoSearch](https://img.shields.io/badge/DuckDuckGoSearch-v8.1.1+-green.svg)](https://pypi.org/project/duckduckgo-search/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![Maintained](https://img.shields.io/badge/Maintained%3F-yes-green.svg)](https://github.com/SimeonDee/orchestrator-worker-agentic-ai-workflow)
 
 A demonstration of building a ReAct (Reasoning and Acting) agent using LangGraph and LangChain, featuring tool integration for web search, Wikipedia queries, and custom data retrieval.
 
@@ -117,12 +124,6 @@ The agent uses LangGraph to create a stateful workflow:
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
 
 ## Dependencies
-
-![LangChain](https://img.shields.io/pypi/v/langchain)
-![LangGraph](https://img.shields.io/pypi/v/langgraph)
-![OpenAI](https://img.shields.io/pypi/v/openai)
-![DuckDuckGo Search](https://img.shields.io/pypi/v/duckduckgo-search)
-![Wikipedia](https://img.shields.io/pypi/v/wikipedia)
 
 - LangChain & LangGraph for agent framework
 - OpenAI API for language model
