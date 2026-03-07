@@ -6,3 +6,7 @@ python-dotenv
 wikipedia
 duckduckgo-search
 ddgs
+grandalf # for graph drawing
+ipython
+pygraphviz
+ipykernel

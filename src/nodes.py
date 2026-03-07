@@ -69,7 +69,7 @@ def tool_node(state: GraphStateSchema) -> GraphStateSchema:
 def if_tool_call(state: GraphStateSchema) -> str:
     """This function checks if current message is a tool call or not."""
     last_message = state.messages[-1]
-    if isinstance(last_message, ToolMessage) and last_message.tool_calls:
+    if isinstance(last_message, AIMessage) and last_message.tool_calls:
         return "tool_call"
     else:
         return "end"
