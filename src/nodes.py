@@ -8,6 +8,7 @@ from schemas import GraphStateSchema
 
 from tools import wiki_tool, ddg_tool, tools
 from llms import llm_with_tools
+from prompts import SYSTEM_PROMPT
 
 
 # Nodes
@@ -18,21 +19,14 @@ def llm_node(state: GraphStateSchema) -> GraphStateSchema:
     CURRENT_TIME = datetime.now().strftime(
         "%B %d, %Y, %I:%M %p",
     )  # March 06, 2026, 09:16 PM
-    SYSTEM_PROMPT = f"""
-        You are a helpful assistant. 
-        Current Time: {CURRENT_TIME}.
-
-        You have access to the following tools:
-        1. {wiki_tool.name}: Use this tool for accessing web contents from
-            wikipedia.
-        2. {ddg_tool.name}: Use this tool for accessing current information
-            from DuckDuckGo Search website.
-        3. fetch_record_tool: Use this tool to fetch a customer's record given 
-            the customer's id.
-    """
+    system_prompt = SYSTEM_PROMPT.format(
+        CURRENT_TIME,
+        wiki_tool.name,
+        ddg_tool.name,
+    )
     prompt = ChatPromptTemplate.from_messages(
         [
-            ("system", SYSTEM_PROMPT),
+            ("system", system_prompt),
             ("human", {input}),
         ]
     )
